@@ -1,0 +1,21 @@
+server:
+  port: 8090
+
+spring:
+  application:
+    name: mcp-server-redis
+  main:
+    banner-mode: off
+  data:
+    redis:
+      host: 192.168.124.6
+      port: 6379
+  ai:
+    mcp:
+      server:
+        name: mcp-server-redis
+        version: 1.0.0
+        protocol: STREAMABLE
+        type: SYNC
+        streamable-http:
+          mcp-endpoint: /api/mcp
